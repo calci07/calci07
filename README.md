@@ -112,9 +112,6 @@ Built and maintained full-stack web applications, interactive product experience
 ---
 
 
-
----
-
 ### Selected Projects
 
 #### Xtreme Canopies: Shopify Website & Custom Quote Experience
