@@ -111,31 +111,7 @@ Built and maintained full-stack web applications, interactive product experience
 
 ---
 
-### GitHub Activity
 
-<table>
-  <tr>
-    <td colspan="2">
-      <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=calci07&theme=tokyo-night&hide_border=true&area=true&custom_title=Gerald%20Bitago%27s%20Contribution%20Graph" alt="Gerald Bitago contribution graph" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=calci07&theme=tokyonight" alt="GitHub stats" />
-    </td>
-    <td width="50%">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=calci07&theme=tokyonight&utcOffset=8" alt="Productive time" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=calci07&theme=tokyonight" alt="Repos per language" />
-    </td>
-    <td width="50%">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=calci07&theme=tokyonight" alt="Most commit language" />
-    </td>
-  </tr>
-</table>
 
 ---
 
